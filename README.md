@@ -5,7 +5,7 @@ This project contains a Jupyter notebook for querying Akamai EdgeDNS and inspect
 The notebook currently focuses on two steps:
 
 1. List EdgeDNS zones filtered to DNSSEC `warning` and `error` states.
-2. Fetch per-zone DNSSEC status details and print the zone plus alert code, for example `example.com:PARENT_DS_MISSING`.
+2. Fetch per-zone DNSSEC status details and print the zone plus alert code, for example `example.com:PARENT_DS_MISSING`. If error is OLD_DNSEY it will print new DNSSEC key info.
 
 ## Requirements
 
